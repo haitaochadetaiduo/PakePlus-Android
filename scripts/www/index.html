@@ -351,14 +351,14 @@
                 position: fixed; left: 0; right: 0; bottom: 0; top: auto;
                 z-index: 99;
                 display: grid !important; grid-template-columns: repeat(4, 1fr);
-                gap: 6px; flex-wrap: nowrap;
-                padding: 6px 5px calc(7px + env(safe-area-inset-bottom));
+                gap: 3px; flex-wrap: nowrap;
+                padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
                 background: linear-gradient(135deg, #0f2c5c 0%, #1e4d8f 55%, #2563eb 100%);
                 box-shadow: 0 -4px 20px rgba(15,44,92,0.38);
             }
             .tab-btn {
                 flex: none !important; width: 100%; margin: 0;
-                padding: 7px 2px; font-size: 11.5px; line-height: 1.25;
+                padding: 4px 1px; font-size: 10.5px; line-height: 1.1;
                 white-space: normal; word-break: break-all; text-align: center;
                 background: rgba(255,255,255,0.10); color: #dbeafe;
                 border-color: transparent; box-shadow: none;
@@ -366,14 +366,14 @@
             .tab-btn.active { background: #fff; color: #1e3a8a; border-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
 
             /* 主工作区（场景模板：菜单+表单+预览）纵向堆叠、整体可滚动 */
-            .container { flex-direction: column; overflow: visible; padding: 12px 12px 150px; gap: 14px; }
+            .container { flex-direction: column; overflow: visible; padding: 12px 12px 96px; gap: 14px; }
             .sidebar { width: 100%; }
             .workspace { overflow: visible; }
             .form-area { max-height: none; padding: 16px; }
             .preview-area { padding: 16px; }
 
             /* 各全屏功能页（档案/记事本/计算器/检验/感染/巡测/哨兵）底部避让 */
-            .arch-body { padding: 14px 14px 160px; }
+            .arch-body { padding: 14px 14px 104px; }
             .arch-header { padding: 14px 14px; }
             .arch-header h1 { font-size: 17px; }
 
@@ -390,7 +390,7 @@
             .modal { width: 100%; max-width: 92vw; }
         }
         @media screen and (max-width:360px){
-            .tab-btn { font-size: 10.5px; padding: 6px 1px; }
+            .tab-btn { font-size: 10px; padding: 4px 1px; }
         }
     
         /* ============ 【手机强制适配】不依赖 CSS 视口宽度：
@@ -402,18 +402,29 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
                 position: fixed; left: 0; right: 0; bottom: 0; top: auto;
                 z-index: 99;
                 display: grid !important; grid-template-columns: repeat(4, 1fr);
-                gap: 6px; flex-wrap: nowrap;
-                padding: 6px 5px calc(7px + env(safe-area-inset-bottom));
+                gap: 3px; flex-wrap: nowrap;
+                padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
                 background: linear-gradient(135deg, #0f2c5c 0%, #1e4d8f 55%, #2563eb 100%);
                 box-shadow: 0 -4px 20px rgba(15,44,92,0.38);
             }html.mobile-app .tab-btn {
                 flex: none !important; width: 100%; margin: 0;
-                padding: 7px 2px; font-size: 11.5px; line-height: 1.25;
+                padding: 4px 1px; font-size: 10.5px; line-height: 1.1;
                 white-space: normal; word-break: break-all; text-align: center;
                 background: rgba(255,255,255,0.10); color: #dbeafe;
                 border-color: transparent; box-shadow: none;
-            }html.mobile-app .tab-btn.active { background: #fff; color: #1e3a8a; border-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); }html.mobile-app .container { flex-direction: column; overflow: visible; padding: 12px 12px 150px; gap: 14px; }html.mobile-app .sidebar { width: 100%; }html.mobile-app .workspace { overflow: visible; }html.mobile-app .form-area { max-height: none; padding: 16px; }html.mobile-app .preview-area { padding: 16px; }html.mobile-app .arch-body { padding: 14px 14px 160px; }html.mobile-app .arch-header { padding: 14px 14px; }html.mobile-app .arch-header h1 { font-size: 17px; }html.mobile-app .rd-table { font-size: 12px; min-width: 640px; }html.mobile-app .rd-bed-big { font-size: 19px; padding: 2px 7px; }html.mobile-app .rd-nm { font-size: 14px; }html.mobile-app .sc-display { font-size: 32px; padding: 18px 14px; }html.mobile-app .sent-cd { font-size: 34px; }html.mobile-app .sent-mon-cd { font-size: 28px; }html.mobile-app .modal { width: 100%; max-width: 92vw; }
+            }html.mobile-app .tab-btn.active { background: #fff; color: #1e3a8a; border-color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); }html.mobile-app .container { flex-direction: column; overflow: visible; padding: 12px 12px 96px; gap: 14px; }html.mobile-app .sidebar { width: 100%; }html.mobile-app .workspace { overflow: visible; }html.mobile-app .form-area { max-height: none; padding: 16px; }html.mobile-app .preview-area { padding: 16px; }html.mobile-app .arch-body { padding: 14px 14px 104px; }html.mobile-app .arch-header { padding: 14px 14px; }html.mobile-app .arch-header h1 { font-size: 17px; }html.mobile-app .rd-table { font-size: 12px; min-width: 640px; }html.mobile-app .rd-bed-big { font-size: 19px; padding: 2px 7px; }html.mobile-app .rd-nm { font-size: 14px; }html.mobile-app .sc-display { font-size: 32px; padding: 18px 14px; }html.mobile-app .sent-cd { font-size: 34px; }html.mobile-app .sent-mon-cd { font-size: 28px; }html.mobile-app .modal { width: 100%; max-width: 92vw; }
         
+    
+        /* 效期推算：自定义预设物品下拉（替代原生 datalist，兼容打包 WebView / 微信 / 手机浏览器） */
+        .exp-dd-wrap{position:relative}
+        .exp-dd-panel{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:80;background:#fff;border:1px solid #cbd5e1;border-radius:10px;box-shadow:0 8px 24px rgba(15,23,42,.16);max-height:260px;overflow:auto;display:none;padding:4px}
+        .exp-dd-panel.open{display:block}
+        .exp-dd-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;cursor:pointer;font-size:13.5px;line-height:1.3;-webkit-tap-highlight-color:transparent}
+        .exp-dd-item:hover,.exp-dd-item:active{background:#eef2ff}
+        .exp-dd-item.hide{display:none}
+        .exp-dd-item .nm{flex:1;min-width:0}
+        .exp-dd-item .tag{flex:0 0 auto;font-size:12px;color:#1d4ed8;font-weight:600;white-space:nowrap}
+        .exp-dd-empty{padding:10px;color:#94a3b8;font-size:13px;text-align:center}
     </style>
 
     <script>
@@ -992,7 +1003,13 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
                     <div class="calc-tip" style="margin:0 0 10px">选择物品或手动输入开封时间与有效期，自动推算到期时间与剩余时间，并按红/橙/绿预警。数据仅在本机计算。</div>
                     <div class="calc-row">
                         <div class="form-group" style="flex:2;min-width:220px"><label>选择物品（可下拉选，也可直接输入自定义名称）</label>
-                            <input class="form-control" id="exp_item" list="exp_item_list" autocomplete="off" placeholder="下拉选预设物品；也可直接键入任意自定义名称" onchange="expPick()" oninput="expPick()"><datalist id="exp_item_list"></datalist>
+                            <div class="exp-dd-wrap">
+                            <div style="display:flex;gap:6px">
+                                <input class="form-control" id="exp_item" autocomplete="off" placeholder="下拉选预设物品；也可直接键入自定义名称" onchange="expPick()" oninput="expPick();expDdFilter()" style="flex:1;min-width:0">
+                                <button type="button" class="btn-back" id="exp_dd_btn" onclick="expToggleDd()" style="white-space:nowrap;flex:0 0 auto">预设 ▾</button>
+                            </div>
+                            <div class="exp-dd-panel" id="exp_dd_panel"></div>
+                        </div>
                         </div>
                         <div class="form-group"><label>开封 / 启用时间</label>
                             <input class="form-control" id="exp_open" type="datetime-local" onchange="expCountdown()">
@@ -2602,7 +2619,7 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             if(kw){ list=list.filter(r=>String(r.name+r.bed+r.diagnosis).indexOf(kw)>=0); }
             if(list.length===0){ box.innerHTML='<div class="rd-empty">'+(patientRecords.length===0?'还没有患者，点上方"＋ 新增患者"开始（与患者档案共用）':'未找到匹配的患者')+'</div>'; renderRoundsStat(); return; }
             let h='<table class="rd-table"><thead><tr>'
-                +'<th>床号/姓名</th><th>体温℃</th><th>脉搏</th><th>呼吸</th><th>血压</th><th>血氧%</th><th>血糖</th><th>拍照</th><th>状态</th><th>操作</th></tr></thead><tbody>';
+                +'<th>床号/姓名</th><th>体温℃</th><th>血压</th><th>脉搏</th><th>血糖</th><th>血氧%</th><th>呼吸</th><th>拍照</th><th>状态</th><th>操作</th></tr></thead><tbody>';
             list.forEach(p=>{
                 const r=rdGet(p.id)||{};
                 const st=rdStatus(r);
@@ -2610,11 +2627,11 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
                 h+='<tr>';
                 h+='<td class="rd-name"><span class="rd-bed-big">'+esc(p.bed||'—')+'</span><span class="rd-nm">'+esc(p.name)+'</span></td>';
                 h+='<td>'+cell('temp')+'</td>';
-                h+='<td>'+cell('pulse')+'</td>';
-                h+='<td>'+cell('resp')+'</td>';
                 h+='<td>'+cell('sbp',' bp')+'</td>';
-                h+='<td>'+cell('spo2')+'</td>';
+                h+='<td>'+cell('pulse')+'</td>';
                 h+='<td>'+cell('glu')+'</td>';
+                h+='<td>'+cell('spo2')+'</td>';
+                h+='<td>'+cell('resp')+'</td>';
                 h+='<td>'+(r.photo?('<img class="rd-thumb" src="'+r.photo+'" onclick="rdViewPhoto(\''+p.id+'\')"><span class="rd-del" onclick="rdDelPhoto(\''+p.id+'\')">✕</span>'):'<span class="rd-cam" onclick="rdPickPhoto(\''+p.id+'\')">📷</span>')+'</td>';
                 h+='<td><span class="rd-badge '+st.cls+'">'+st.txt+'</span></td>';
                 h+='<td style="white-space:nowrap"><button class="btn-back" style="padding:3px 10px;font-size:12px" onclick="rdShowDetail(\''+p.id+'\')">查看</button><button class="btn-danger" style="padding:3px 10px;font-size:12px;margin-left:4px" onclick="rdDelPatient(\''+p.id+'\')">出院/删除</button></td>';
@@ -2654,7 +2671,7 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             const nameMap={temp:'体温',pulse:'脉搏',resp:'呼吸',sbp:'血压',dbp:'血压(下)',spo2:'血氧',glu:'血糖'};
             const unitMap={temp:'℃',pulse:'次/分',resp:'次/分',sbp:'mmHg',dbp:'mmHg',spo2:'%',glu:''};
             const val=function(f){ const raw=(r[f]!=null?String(r[f]):''); const ab=rdAbn(f,r[f]); let disp=raw; if(f==='sbp'&&raw&&raw.indexOf('/')<0&&r.dbp){ disp=raw+'/'+String(r.dbp); } return '<div style="flex:1;min-width:31%;text-align:center;padding:9px 6px;border:1px solid '+(ab?'#fecaca':'#e2e8f0')+';border-radius:9px;background:'+(ab?'#fef2f2':'#f8fafc')+'"><div style="font-size:12px;color:#64748b">'+nameMap[f]+'</div><div style="font-size:18px;font-weight:800;color:'+(ab?'#dc2626':'#1e293b')+';margin-top:2px">'+(disp?esc(disp)+(unitMap[f]?'<span style="font-size:12px;font-weight:600"> '+unitMap[f]+'</span>':''):'—')+'</div></div>'; };
-            const vitals='<div style="display:flex;flex-wrap:wrap;gap:8px">'+val('temp')+val('pulse')+val('resp')+'</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">'+val('sbp')+val('spo2')+val('glu')+'</div>';
+            const vitals='<div style="display:flex;flex-wrap:wrap;gap:8px">'+val('temp')+val('sbp')+val('pulse')+'</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">'+val('glu')+val('spo2')+val('resp')+'</div>';
             document.getElementById('rdDetailTitle').textContent='患者巡测详情';
             document.getElementById('rdDetailMeta').innerHTML=
                 '<div style="font-size:13px;color:#47556b;line-height:1.9">'+
@@ -2723,10 +2740,10 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             if(patientRecords.length===0){ alert('还没有患者'); return; }
             const pad=(s,n)=>{ s=String(s==null?'':s); while(s.length<n) s+=' '; return s; };
             let txt='海桃桃护士助手 · 全科巡测单\n查房日期：'+date+'　班次：'+rdShift+'　导出时间：'+rdTodayStr()+'\n';
-            txt+='床号\t姓名\t体温\t脉搏\t呼吸\t血压\t血氧\t血糖\t状态\n';
+            txt+='床号\t姓名\t体温\t血压\t脉搏\t血糖\t血氧\t呼吸\t状态\n';
             patientRecords.forEach(p=>{ const r=rdGet(p.id)||{}; const st=rdStatus(r).txt;
                 const mark=(f,v)=>{ let s=String(v||'').trim(); if(s && rdAbn(f,v)) s+='*'; return s; };
-                txt+=pad(p.bed||'-',6)+'\t'+pad(p.name,6)+'\t'+mark('temp',r.temp)+'\t'+mark('pulse',r.pulse)+'\t'+mark('resp',r.resp)+'\t'+mark('sbp',r.sbp)+'\t'+mark('spo2',r.spo2)+'\t'+mark('glu',r.glu)+'\t'+st+'\n'; });
+                txt+=pad(p.bed||'-',6)+'\t'+pad(p.name,6)+'\t'+mark('temp',r.temp)+'\t'+mark('sbp',r.sbp)+'\t'+mark('pulse',r.pulse)+'\t'+mark('glu',r.glu)+'\t'+mark('spo2',r.spo2)+'\t'+mark('resp',r.resp)+'\t'+st+'\n'; });
             txt+='\n（* 表示超出通用参考范围，请以医嘱为准）';
             copyText(txt,'已复制 '+date+' '+rdShift+' 巡测单，可粘贴到备忘录/微信');
         }
@@ -3192,10 +3209,7 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             {name:"德谷门冬双胰岛素（诺和佳）", spec:"笔芯 3ml:300IU（U-100）", v:4, u:"w"}
         ];
         function expInitItems(){
-            const dl=document.getElementById('exp_item_list'); if(!dl) return;
-            let opt='';
-            EXP_ITEMS.forEach((it)=>{ if(!it.sep){ opt+='<option value="'+escN(it.name)+'" label="'+escN((it.spec||'')+'  效期'+it.v+(it.u==='h'?'小时':it.u==='d'?'天':'周'))+'"></option>'; } });
-            dl.innerHTML=opt;
+            expRenderDd();
             const tb=document.getElementById('exp_ins_tb');
             if(tb){ const uMap={h:'小时',d:'天',w:'周'};
                 const sidx=EXP_ITEMS.findIndex(x=>x.sep && /胰岛素/.test(x.name));
@@ -3203,6 +3217,40 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
                 tb.innerHTML=insArr.map(x=>'<tr><td class="rd-name">'+escN(x.name)+'</td><td>'+escN(x.spec||'—')+'</td><td>'+x.v+uMap[x.u]+'</td></tr>').join('');
             }
         }
+        // 自定义预设物品下拉：用可点击列表替代原生 datalist，任何 WebView / 手机浏览器均可正常选择
+        function expRenderDd(){
+            const panel=document.getElementById('exp_dd_panel'); if(!panel) return;
+            let h='';
+            EXP_ITEMS.forEach(function(it,idx){ if(it.sep) return;
+                const life='效期'+it.v+(it.u==='h'?'小时':it.u==='d'?'天':'周');
+                h+='<div class="exp-dd-item" data-idx="'+idx+'"><span class="nm">'+escN(it.name)+(it.spec?' <span style="color:#94a3b8;font-weight:400">'+escN(it.spec)+'</span>':'')+'</span><span class="tag">'+escN(life)+'</span></div>';
+            });
+            panel.innerHTML=h;
+            panel.querySelectorAll('.exp-dd-item').forEach(function(el){
+                el.addEventListener('click',function(){ expChooseDd(this.getAttribute('data-idx')); });
+            });
+        }
+        function expToggleDd(){ const p=document.getElementById('exp_dd_panel'); if(!p) return;
+            if(p.classList.contains('open')){ p.classList.remove('open'); }
+            else { expDdFilter(); p.classList.add('open'); } }
+        function expDdFilter(){ const p=document.getElementById('exp_dd_panel'); if(!p) return;
+            const kw=(document.getElementById('exp_item').value||'').trim().toLowerCase();
+            let visible=0;
+            p.querySelectorAll('.exp-dd-item').forEach(function(el){
+                const it=EXP_ITEMS[parseInt(el.getAttribute('data-idx'))];
+                const hit=!kw||(it&&((it.name||'').toLowerCase().indexOf(kw)>=0||(it.spec||'').toLowerCase().indexOf(kw)>=0));
+                el.classList.toggle('hide',!hit); if(hit) visible++;
+            });
+            let e=p.querySelector('.exp-dd-empty');
+            if(visible===0){ if(!e){ e=document.createElement('div'); e.className='exp-dd-empty'; e.textContent='无匹配预设，可直接输入自定义名称'; p.appendChild(e);} }
+            else if(e){ e.parentNode.removeChild(e); }
+        }
+        function expChooseDd(idx){ const it=EXP_ITEMS[parseInt(idx)]; if(!it) return;
+            const inp=document.getElementById('exp_item'); if(inp){ inp.value=it.name; }
+            expPick();
+            const p=document.getElementById('exp_dd_panel'); if(p) p.classList.remove('open'); }
+        document.addEventListener('click',function(ev){ const p=document.getElementById('exp_dd_panel'); if(!p||!p.classList.contains('open')) return;
+            const w=document.querySelector('.exp-dd-wrap'); if(w&&!w.contains(ev.target)){ p.classList.remove('open'); } });
         function expPick(){
             const sel=document.getElementById('exp_item'); const nm=(sel.value||'').trim();
             if(nm===""){ document.getElementById('exp_life').value=''; return; }
@@ -3472,15 +3520,15 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             if(rdTemp.length===0){ box.innerHTML='<div class="rd-empty">临时名单为空——上方填好床号/姓名，点「＋ 加入临时名单」即可开始临时测量。</div>'; rdTStat(); return; }
             const list=rdTemp.slice();
             list.sort((a,b)=>String(a.bed).localeCompare(String(b.bed),'zh-Hans-CN',{numeric:true}));
-            let h='<table class="rd-table"><thead><tr><th>床号/姓名</th><th>体温℃</th><th>脉搏</th><th>呼吸</th><th>血压</th><th>血氧%</th><th>血糖</th><th>拍照</th><th>状态</th><th>操作</th></tr></thead><tbody>';
+            let h='<table class="rd-table"><thead><tr><th>床号/姓名</th><th>体温℃</th><th>血压</th><th>脉搏</th><th>血糖</th><th>血氧%</th><th>呼吸</th><th>拍照</th><th>状态</th><th>操作</th></tr></thead><tbody>';
             list.forEach(p=>{
                 const r=rdTGet(p.id)||{};
                 const st=rdTStatus(r);
                 const cell=(f,cls)=>{ const ab=rdAbn(f,r[f])?' ab':''; return '<input class="rd-in'+(cls||'')+ab+'" data-f="'+f+'" data-p="'+p.id+'" value="'+esc(r[f]||'')+'" onchange="rdTCommit(this)" oninput="rdTMark(this)" inputmode="decimal" autocomplete="off">'; };
                 h+='<tr>';
                 h+='<td class="rd-name"><span class="rd-bed-big">'+esc(p.bed||'—')+'</span><span class="rd-nm">'+esc(p.name)+'</span></td>';
-                h+='<td>'+cell('temp')+'</td><td>'+cell('pulse')+'</td><td>'+cell('resp')+'</td>';
-                h+='<td>'+cell('sbp',' bp')+'</td><td>'+cell('spo2')+'</td><td>'+cell('glu')+'</td>';
+                h+='<td>'+cell('temp')+'</td><td>'+cell('sbp',' bp')+'</td><td>'+cell('pulse')+'</td>';
+                h+='<td>'+cell('glu')+'</td><td>'+cell('spo2')+'</td><td>'+cell('resp')+'</td>';
                 h+='<td>'+(r.photo?('<img class="rd-thumb" src="'+r.photo+'" onclick="rdTViewPhoto(&#39;'+p.id+'&#39;)"><span class="rd-del" onclick="rdTDelPhoto(&#39;'+p.id+'&#39;)">✕</span>'):'<span class="rd-cam" onclick="rdTPickPhoto(&#39;'+p.id+'&#39;)">📷</span>')+'</td>';
                 h+='<td><span class="rd-badge '+st.cls+'">'+st.txt+'</span></td>';
                 h+='<td style="white-space:nowrap"><button class="btn-back" style="padding:3px 10px;font-size:12px" onclick="rdTShowDetail(&#39;'+p.id+'&#39;)">查看</button><button class="btn-danger" style="padding:3px 10px;font-size:12px;margin-left:4px" onclick="rdTDel(&#39;'+p.id+'&#39;)">移除</button></td>';
@@ -3530,10 +3578,10 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             if(rdTemp.length===0){ alert('临时名单为空'); return; }
             const d=rtDateVal(); const pad=(s,n)=>{ s=String(s==null?'':s); while(s.length<n) s+=' '; return s; };
             let txt='海桃桃护士助手 · 临时测量单\n测量日期：'+d+'　导出时间：'+rdTodayStr()+'\n';
-            txt+='床号\t姓名\t体温\t脉搏\t呼吸\t血压\t血氧\t血糖\t状态\n';
+            txt+='床号\t姓名\t体温\t血压\t脉搏\t血糖\t血氧\t呼吸\t状态\n';
             const mark=(f,v)=>{ let s=String(v||'').trim(); if(s && rdAbn(f,v)) s+='*'; return s; };
             rdTemp.slice().sort((a,b)=>String(a.bed).localeCompare(String(b.bed),'zh-Hans-CN',{numeric:true})).forEach(p=>{ const r=rdTGet(p.id)||{}; const st=rdTStatus(r).txt;
-                txt+=pad(p.bed||'-',6)+'\t'+pad(p.name,6)+'\t'+mark('temp',r.temp)+'\t'+mark('pulse',r.pulse)+'\t'+mark('resp',r.resp)+'\t'+mark('sbp',r.sbp)+'\t'+mark('spo2',r.spo2)+'\t'+mark('glu',r.glu)+'\t'+st+'\n'; });
+                txt+=pad(p.bed||'-',6)+'\t'+pad(p.name,6)+'\t'+mark('temp',r.temp)+'\t'+mark('sbp',r.sbp)+'\t'+mark('pulse',r.pulse)+'\t'+mark('glu',r.glu)+'\t'+mark('spo2',r.spo2)+'\t'+mark('resp',r.resp)+'\t'+st+'\n'; });
             txt+='\n（* 表示超出通用参考范围，请以医嘱为准）';
             copyText(txt,'已复制 '+d+' 临时测量单，可粘贴到备忘录/微信');
         }
@@ -3548,7 +3596,7 @@ html.mobile-app, html.mobile-app body { height: auto !important; min-height: 100
             const nameMap={temp:'体温',pulse:'脉搏',resp:'呼吸',sbp:'血压',dbp:'血压(下)',spo2:'血氧',glu:'血糖'};
             const unitMap={temp:'℃',pulse:'次/分',resp:'次/分',sbp:'mmHg',dbp:'mmHg',spo2:'%',glu:''};
             const val=function(f){ const raw=(r[f]!=null?String(r[f]):''); const ab=rdAbn(f,r[f]); let disp=raw; if(f==='sbp'&&raw&&raw.indexOf('/')<0&&r.dbp){ disp=raw+'/'+String(r.dbp); } return '<div style="flex:1;min-width:31%;text-align:center;padding:9px 6px;border:1px solid '+(ab?'#fecaca':'#e2e8f0')+';border-radius:9px;background:'+(ab?'#fef2f2':'#f8fafc')+'"><div style="font-size:12px;color:#64748b">'+nameMap[f]+'</div><div style="font-size:18px;font-weight:800;color:'+(ab?'#dc2626':'#1e293b')+';margin-top:2px">'+(disp?esc(disp)+(unitMap[f]?'<span style="font-size:12px;font-weight:600"> '+unitMap[f]+'</span>':''):'—')+'</div></div>'; };
-            const vitals='<div style="display:flex;flex-wrap:wrap;gap:8px">'+val('temp')+val('pulse')+val('resp')+'</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">'+val('sbp')+val('spo2')+val('glu')+'</div>';
+            const vitals='<div style="display:flex;flex-wrap:wrap;gap:8px">'+val('temp')+val('sbp')+val('pulse')+'</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">'+val('glu')+val('spo2')+val('resp')+'</div>';
             document.getElementById('rtDetailVitals').innerHTML=vitals;
             document.getElementById('rtDetailMeta').innerHTML='<div style="font-size:13px;color:#47556b;line-height:1.9"><div><b>'+(p.bed?esc(p.bed)+'床 ':'')+esc(p.name)+'</b>　<b>测量日期：</b>'+esc(date)+(r.time?('　<b>记录时间：</b>'+esc(r.time)):'')+'</div></div>';
             const nb=document.getElementById('rtDetailNote'); if(nb) nb.value=r.note||'';
